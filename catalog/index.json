@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "0.1.0",
+  "catalogVersion": "0.2.0",
   "sources": {},
   "bots": [],
   "skills": [],
@@ -71,6 +71,50 @@
       "license": "proprietária",
       "verified": false,
       "path": "agents/assistente-de-pesquisa"
+    },
+    {
+      "id": "inteligencia-de-negocio",
+      "name": "Inteligência de negócio",
+      "description": "Responde perguntas sobre os dados do negócio com números, gráficos e tabelas, mostrando de onde vem cada valor.",
+      "slug": "inteligencia-de-negocio",
+      "versionId": "0.2.0",
+      "source": "openbot-main (1) (MIT)",
+      "license": "MIT",
+      "verified": false,
+      "path": "agents/inteligencia-de-negocio"
+    },
+    {
+      "id": "pesquisa-profunda",
+      "name": "Pesquisa profunda",
+      "description": "Pesquisa uma pergunta na web e nos seus documentos, e escreve um resumo com resposta clara e fonte para cada afirmação.",
+      "slug": "pesquisa-profunda",
+      "versionId": "0.2.0",
+      "source": "openbot-main (1) (MIT)",
+      "license": "MIT",
+      "verified": false,
+      "path": "agents/pesquisa-profunda"
+    },
+    {
+      "id": "briefing-de-reuniao",
+      "name": "Briefing de reunião",
+      "description": "Antes da reunião, mostra quem vem e o que conquistar; depois, registra decisões, responsáveis e rascunhos de acompanhamento.",
+      "slug": "briefing-de-reuniao",
+      "versionId": "0.2.0",
+      "source": "openbot-main (1) (MIT)",
+      "license": "MIT",
+      "verified": false,
+      "path": "agents/briefing-de-reuniao"
+    },
+    {
+      "id": "status-de-projeto",
+      "name": "Status de projeto",
+      "description": "Transforma o trabalho do gerenciador de tarefas, do repositório de código e do chat num status do projeto, e rascunha a atualização para um canal ou e-mail.",
+      "slug": "status-de-projeto",
+      "versionId": "0.2.0",
+      "source": "openbot-main (1) (MIT)",
+      "license": "MIT",
+      "verified": false,
+      "path": "agents/status-de-projeto"
     }
   ]
 }
