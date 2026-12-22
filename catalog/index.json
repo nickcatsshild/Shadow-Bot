@@ -4,5 +4,73 @@
   "sources": {},
   "bots": [],
   "skills": [],
-  "plugins": []
+  "plugins": [],
+  "agents": [
+    {
+      "id": "resumo-da-manha",
+      "name": "Resumo da manhã",
+      "description": "Resume as prioridades do dia a partir das fontes conectadas.",
+      "slug": "resumo-da-manha",
+      "versionId": "0.1.0",
+      "source": "shadowbot",
+      "license": "proprietária",
+      "verified": false,
+      "path": "agents/resumo-da-manha"
+    },
+    {
+      "id": "triagem-de-caixa-de-entrada",
+      "name": "Triagem de caixa de entrada",
+      "description": "Separa os e-mails em responder hoje, responder depois, arquivar e informativo.",
+      "slug": "triagem-de-caixa-de-entrada",
+      "versionId": "0.1.0",
+      "source": "shadowbot",
+      "license": "proprietária",
+      "verified": false,
+      "path": "agents/triagem-de-caixa-de-entrada"
+    },
+    {
+      "id": "revisor-de-pull-request",
+      "name": "Revisor de pull request",
+      "description": "Revisa mudanças de código procurando bugs, testes faltando e riscos de segurança.",
+      "slug": "revisor-de-pull-request",
+      "versionId": "0.1.0",
+      "source": "shadowbot",
+      "license": "proprietária",
+      "verified": false,
+      "path": "agents/revisor-de-pull-request"
+    },
+    {
+      "id": "resumo-semanal",
+      "name": "Resumo semanal",
+      "description": "Resume o que foi feito na semana, o que ficou pendente e o que vem a seguir.",
+      "slug": "resumo-semanal",
+      "versionId": "0.1.0",
+      "source": "shadowbot",
+      "license": "proprietária",
+      "verified": false,
+      "path": "agents/resumo-semanal"
+    },
+    {
+      "id": "triagem-de-suporte",
+      "name": "Triagem de suporte",
+      "description": "Classifica chamados por urgência e prepara rascunhos de resposta para revisão.",
+      "slug": "triagem-de-suporte",
+      "versionId": "0.1.0",
+      "source": "shadowbot",
+      "license": "proprietária",
+      "verified": false,
+      "path": "agents/triagem-de-suporte"
+    },
+    {
+      "id": "assistente-de-pesquisa",
+      "name": "Assistente de pesquisa",
+      "description": "Pesquisa uma pergunta, cita as fontes e deixa claro o que não foi possível confirmar.",
+      "slug": "assistente-de-pesquisa",
+      "versionId": "0.1.0",
+      "source": "shadowbot",
+      "license": "proprietária",
+      "verified": false,
+      "path": "agents/assistente-de-pesquisa"
+    }
+  ]
 }

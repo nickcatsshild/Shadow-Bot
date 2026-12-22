@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "triagem-de-caixa-de-entrada",
+  "name": "Triagem de caixa de entrada",
+  "job": "Separa os e-mails em responder hoje, responder depois, arquivar e informativo.",
+  "autonomy": "act",
+  "instructions": "Leia os e-mails não lidos e classifique cada um em: responder hoje, responder depois, arquivar ou informativo. Para cada e-mail que pede resposta, escreva o assunto e uma frase com o que a pessoa precisa. Nunca envie e-mails, apague mensagens ou mude regras da caixa sem pedido explícito.",
+  "suggestedPrompts": [
+    "Faça a triagem da caixa de entrada",
+    "Quais e-mails precisam de resposta hoje?"
+  ]
+}

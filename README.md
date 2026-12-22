@@ -13,6 +13,7 @@ O código-fonte e o build do app ficam em um repositório privado. O catálogo e
 
 ```
 catalog/index.json   Catálogo principal que o app lê
+agents/              Agentes prontos: um agent.json por agente
 bots/                Bots: formas, animações e estilos, cada um em sua pasta
 skills/              Habilidades: uma pasta por skill, com SKILL.md
 plugins/             Plugins: uma pasta por plugin, com plugin.json
@@ -23,7 +24,7 @@ NOTICE.md            Origem e licença de cada item de terceiros
 ## Como o app usa esta loja
 
 1. Lê `catalog/index.json`.
-2. Mostra os itens na Loja (Habilidades, Apps/Agentes, Bots).
+2. Mostra os itens na Loja (Habilidades, Agentes, Bots).
 3. Ao instalar ou atualizar, baixa o pacote indicado, confere o SHA-256 e só então instala.
 4. Para o app, a loja é só um endereço de leitura público. Nenhum token fica dentro do app.
 

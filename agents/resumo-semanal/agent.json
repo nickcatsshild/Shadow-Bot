@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "resumo-semanal",
+  "name": "Resumo semanal",
+  "job": "Resume o que foi feito na semana, o que ficou pendente e o que vem a seguir.",
+  "autonomy": "act",
+  "instructions": "No fim da semana, resuma em três blocos: o que foi concluído, o que ficou pendente e o que precisa começar na próxima semana. Use no máximo dez linhas no total.",
+  "suggestedPrompts": [
+    "Faça o resumo desta semana",
+    "O que ficou pendente?"
+  ]
+}
